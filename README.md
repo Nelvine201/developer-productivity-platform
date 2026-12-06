@@ -23,7 +23,6 @@ For full details, see the documentation in [`docs/`](docs/):
 - **API:** HTTPS and JSON
 - **Database:** PostgreSQL
 - **Version control:** Git and GitHub
-- **AI-assisted development:** Antigravity
 
 ## MVP Scope
 
