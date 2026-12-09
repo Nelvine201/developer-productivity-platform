@@ -1,6 +1,6 @@
 # Developer Productivity Platform
 
-> **Current Status:** Phase 0 — Planning and foundation (Documentation only; no application code has been written.)
+> **Current Status:** Phase 0 Complete — Ready to begin Phase 1 (Authentication and Database).
 
 ## Overview
 
@@ -11,6 +11,7 @@ For full details, see the documentation in [`docs/`](docs/):
 - [Project Overview](docs/PROJECT_OVERVIEW.md) — Product direction, MVP scope, project discipline, and decision status.
 - [Roadmap](docs/ROADMAP.md) — Sequential development phases (Phases 0–6).
 - [Architecture](docs/ARCHITECTURE.md) — Proposed technology stack, high-level system structure, and undecided technical choices.
+- [UI/UX Specification](docs/UI_UX_SPECIFICATION.md) — Colour palette, layout shell, screen specifications, and reusable UI components.
 - [Progress](docs/PROGRESS.md) — Milestone log and verification status.
 - [Future Enhancements](docs/FUTURE_ENHANCEMENTS.md) — Post-MVP ideas intentionally deferred to preserve MVP focus.
 

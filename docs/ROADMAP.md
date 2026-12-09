@@ -4,11 +4,11 @@ Development follows a strict sequential order—working on **one phase at a time
 
 ## Phases
 
-### Phase 0: Planning and foundation *(Current — In Progress)*
-- Establish core project documentation (`README.md` and `docs/`) in `/home/kali/developer-productivity-platform` (created; uncommitted pending review).
-- Basic development environment verified ready: Go `1.27.4`, Git `2.53.0` (repository initialized on `main`), Node.js `24.22.2`, npm `12.2.2`, PostgreSQL `18` cluster online, and Antigravity connected to Kali through SSH.
-- Remaining Phase 0 / pre-Phase 1 tooling and setup decisions (e.g., Wails CLI setup, GitHub remote configuration, repository layout, and initial commit) are **Pending / Undecided**.
-- No application code, package installation, or database table creation.
+### Phase 0: Planning and foundation *(Completed)*
+- Established core project documentation (`README.md`, `docs/PROJECT_OVERVIEW.md`, `docs/ROADMAP.md`, `docs/ARCHITECTURE.md`, `docs/PROGRESS.md`, `docs/FUTURE_ENHANCEMENTS.md`, and `docs/UI_UX_SPECIFICATION.md`).
+- Verified development environment: Go `1.27.4`, Git `2.53.0`, Node.js `v24.22.2`, npm `12.2.2`, PostgreSQL `18.6` (installed, `18/main` cluster currently `down`), Wails CLI `v2.17.2`, `libgtk-3-dev`, `libwebkit2gtk-4.1-dev`, and `pkg-config`.
+- Agreed monorepo layout (`backend/`, `desktop/`, `docs/`).
+- Initialized starter Wails desktop app in `desktop/` and implemented the initial application shell (persistent 7-item sidebar, top header, and placeholder views), verified building with `wails build -tags webkit2_41`.
 
 ### Phase 1: Authentication and database *(Pending)*
 - Covers MVP item 1: User authentication.
