@@ -31,9 +31,9 @@ The following tools and services are verified installed or active in the Kali de
 | Tool / Service | Verified State | Notes |
 | --- | --- | --- |
 | Go | `1.27.4` installed | Available for backend and desktop application development. |
-| Git | `2.53.0` installed (active local version control) | Local repository initialized on `main` at `/home/kali/developer-productivity-platform` (no commits or remote yet). |
+| Git | `2.53.0` installed (active local version control) | Repository initialized on `main` at `/home/kali/Projects/developer-productivity-platform` with `origin` pointing to `https://github.com/Nelvine201/developer-productivity-platform.git`. |
 | Node.js / npm | Node.js `24.22.2`, npm `12.2.2` installed | Available locally if needed for frontend or Wails asset tooling. |
-| PostgreSQL | PostgreSQL `18` cluster online | Database service is running; no project databases or tables created yet. |
+| PostgreSQL | PostgreSQL `18.6` installed (`18/main` cluster currently `down`) | Database server installed on port `5432`; cluster not yet started and no project databases or tables created yet. |
 | Antigravity | Active (connected to Kali through SSH) | AI-assisted development workflow environment. |
 
 ### Proposed Technology Stack
@@ -46,13 +46,24 @@ The application-level architecture choices below remain **Proposed** and are not
 | Backend service        | Go with Gin                            | Proposed | Central online HTTP API server (Gin not yet added/implemented).                |
 | API protocol & format  | HTTPS and JSON                         | Proposed | Transport and payload format between desktop client and backend.               |
 | Database               | PostgreSQL                             | Proposed | Central persistent storage for accounts and productivity data.                 |
-| Remote hosting         | GitHub                                 | Proposed | Proposed remote repository hosting (no remote configured yet).                 |
+| Remote hosting         | GitHub                                 | Agreed   | Remote `origin` configured at `https://github.com/Nelvine201/developer-productivity-platform.git`. |
+
+## Agreed Repository Layout
+
+The project uses a **monorepo** structure with separate Go modules for the desktop client and central backend so they remain decoupled and communicate only over HTTPS and JSON:
+
+```text
+developer-productivity-platform/
+├── backend/    # Central Go + Gin API server and PostgreSQL migrations (Phase 1+)
+├── desktop/    # Wails desktop application (Go + HTML/CSS/JS) (Phase 0+)
+├── docs/       # Architecture, roadmap, schema, UI/UX, and progress documentation
+└── README.md
+```
 
 ## Undecided Technical Details
 
 The following architectural decisions have **not** been finalized and are intentionally left **Undecided** until their corresponding phases:
 
-- **Repository layout:** Monorepo (desktop + backend in one repository) vs. separate repositories/Go modules — **Undecided**.
 - **Authentication mechanism:** Session tokens, JWTs, refresh flow, and password hashing parameters — **Undecided** (Phase 1).
 - **Database schema & migrations:** Table definitions, PostgreSQL driver/query approach, and migration tooling — **Undecided** (Phase 1; no database tables exist in Phase 0).
 - **Offline/connectivity model:** Whether the desktop client caches data locally when offline or requires an active backend connection — **Undecided**.

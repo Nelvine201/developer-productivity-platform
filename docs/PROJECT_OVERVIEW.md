@@ -42,5 +42,6 @@ All work on this repository follows these working rules:
 | Account model | Individual developer accounts | Agreed | MVP focuses on single-developer productivity; team collaboration is deferred. |
 | Data persistence | Central online backend | Agreed | Enables developers to access their data across computers. |
 | Technology stack (proposed) | Wails, Gin, HTTPS/JSON, GitHub, HTML/CSS/JS architecture | Proposed | Proposed application stack and remote hosting; not yet installed, configured, or finalized in code. |
-| Verified local tools & services | Go `1.27.4`, Git `2.53.0` (repo on `main`), Node.js `24.22.2`, npm `12.2.2`, PostgreSQL `18` (cluster online), Antigravity (via SSH) | Installed / Active | Verified present in the Kali development environment; usage in project code awaits Phase 1+. |
-| Auth protocol, DB schema, hosting, repo layout | — | Undecided | To be inspected and proposed when entering the relevant phase. |
+| Repository layout | Monorepo (`backend/`, `desktop/`, `docs/`) | Agreed | Keeps desktop client and central backend decoupled with separate Go modules inside one repository. |
+| Verified local tools & services | Go `1.27.4`, Git `2.53.0` (repo on `main` with GitHub `origin`), Node.js `24.22.2`, npm `12.2.2`, PostgreSQL `18.6` (installed, `18/main` currently `down`), Antigravity (via SSH) | Installed / Verified | Verified present in the Kali development environment; usage in project code awaits Phase 0/1+. |
+| Auth protocol, DB schema, hosting | — | Undecided | To be inspected and proposed when entering the relevant phase. |
