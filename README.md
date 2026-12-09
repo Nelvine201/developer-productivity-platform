@@ -42,3 +42,20 @@ For full details, see the documentation in [`docs/`](docs/):
 - Update [`docs/PROGRESS.md`](docs/PROGRESS.md) at the end of each meaningful milestone.
 - Never mark a task complete without verification.
 - Inspect and propose before making implementation changes.
+
+## Running the Desktop Application
+
+The Wails desktop application lives in [`desktop/`](desktop/). On Kali Linux (using `libwebkit2gtk-4.1-dev`), pass `-tags webkit2_41` to Wails commands.
+
+- **Run the compiled binary:**
+  ```bash
+  ./desktop/build/bin/desktop
+  ```
+- **Run in live development mode (hot-reload):**
+  ```bash
+  cd desktop && ~/go/bin/wails dev -tags webkit2_41
+  ```
+- **Build the production binary:**
+  ```bash
+  cd desktop && ~/go/bin/wails build -tags webkit2_41
+  ```
